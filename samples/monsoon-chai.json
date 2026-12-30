@@ -1,0 +1,12 @@
+{
+  "title": "One cup of monsoon",
+  "style": "soft watercolour illustration, gentle film grain, warm window light",
+  "colors": ["#F4A261", "#264653"],
+  "scenes": [
+    {"narration": "The rain has started, and the whole street smells like chai.", "caption": "It always starts with rain", "camera": "wide shot, slow push in", "image_prompt": "A narrow Mumbai street in monsoon rain, a small chai stall glowing with warm light, soft watercolour illustration, gentle film grain", "motion_prompt": "Rain falls steadily, steam rises from the stall, lights shimmer in the puddles"},
+    {"narration": "Meera runs in with a wet notebook and one unfinished idea.", "caption": "One unfinished idea", "camera": "medium shot, handheld", "image_prompt": "Meera, a young student in a yellow raincoat, holding a wet notebook under the chai stall roof, soft watercolour illustration, warm light", "motion_prompt": "Meera shakes the water off the notebook and smiles, raindrops slide off the roof"},
+    {"narration": "The chai takes three minutes, so she writes for three minutes.", "caption": "Three minutes. Just write.", "camera": "close-up, still", "image_prompt": "Close-up of Meera's hands writing in a notebook beside a small glass of chai, soft watercolour illustration, warm light", "motion_prompt": "The pen moves across the page, steam curls slowly from the glass"},
+    {"narration": "By the last sip, the first page is full.", "caption": "The first page is full", "camera": "overhead shot, slow rise", "image_prompt": "Overhead view of an open notebook full of notes and small drawings, an empty chai glass beside it, soft watercolour illustration", "motion_prompt": "The camera rises gently while a page flutters in the breeze"},
+    {"narration": "You do not need a perfect day, only one small start.", "caption": "Start small. Start today.", "camera": "wide shot, slow pull back", "image_prompt": "Meera in a yellow raincoat walking down a bright wet street as the clouds open, soft watercolour illustration, golden light", "motion_prompt": "Meera walks away from the camera, sunlight spreads across the wet road"}
+  ]
+}
